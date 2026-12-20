@@ -359,6 +359,17 @@
     }
   },
   {
+    "name": "Open Energy Data (Europe)",
+    "description": "Free website with European electricity market data based on ENTSO-E and TSO sources: day-ahead prices for about 50 bidding zones since 2023, generation by technology, cross-border flows, installed capacity, balancing capacity, balancing energy and imbalance prices, and a battery storage revenue index, each chart with Excel download.",
+    "data_type": ["timeseries"],
+    "energy_sector": ["battery", "fossil", "grid", "price", "solar", "wind"],
+    "format": ["excel"],
+    "coverage": ["continental"],
+    "links": {
+      "url": "https://open-energy-data.com/"
+    }
+  },
+  {
     "name": "Open Energy Platform (OEP)",
     "description": "Community-driven open data platform for energy system research hosting over 4,800 tables across schemas including scenario projections, grid infrastructure, climate and weather, demand, supply, emissions, and economic data, with a REST API, standardised OEMetadata, and the Open Energy Ontology (OEO) for consistent annotation.",
     "data_type": ["geospatial", "metadata", "tabular", "timeseries"],
