@@ -219,6 +219,18 @@
     }
   },
   {
+    "name": "GribStream Solar Irradiance Forecasts (Germany)",
+    "description": "Seven forecast products paired with DWD measurements of six-hour mean global horizontal irradiance at 10 German stations in November 2026. Three initialization times per interval allow comparisons of forecast revisions and errors.",
+    "data_type": ["timeseries"],
+    "energy_sector": ["solar", "weather"],
+    "format": ["csv"],
+    "coverage": ["site"],
+    "links": {
+      "url": "https://huggingface.co/datasets/GribStream/germany-solar-forecasts",
+      "docs": "https://gribstream.com/blog/ai-vs-traditional-weather-models-solar-forecast-germany"
+    }
+  },
+  {
     "name": "H2 Infrastructure Map Europe",
     "description": "Interactive map of European hydrogen infrastructure projects covering 250+ production facilities, 180+ transmission pipelines, 60+ distribution networks, 80+ storage sites, and 30+ terminals and ports, with project details including development status and PCI/PMI indicators.",
     "data_type": ["geospatial", "metadata"],
